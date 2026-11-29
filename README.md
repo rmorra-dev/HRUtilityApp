@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/GITHUB_UTENTE/HRUtilityApp/releases/latest"><img alt="Ultima versione" src="https://img.shields.io/github/v/release/GITHUB_UTENTE/HRUtilityApp?label=ultima%20versione&color=4F46E5"></a>
+  <a href="https://github.com/rmorra-dev/HRUtilityApp/releases/latest"><img alt="Ultima versione" src="https://img.shields.io/github/v/release/rmorra-dev/HRUtilityApp?label=ultima%20versione&color=4F46E5"></a>
   <img alt="Windows 10 e 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4">
   <img alt="Lingua italiano" src="https://img.shields.io/badge/lingua-italiano-2EA043">
-  <a href="https://github.com/GITHUB_UTENTE/HRUtilityApp/issues/new/choose"><img alt="Proposte benvenute" src="https://img.shields.io/badge/proposte-benvenute-8B5CF6"></a>
+  <a href="https://github.com/rmorra-dev/HRUtilityApp/issues/new/choose"><img alt="Proposte benvenute" src="https://img.shields.io/badge/proposte-benvenute-8B5CF6"></a>
 </p>
 
 # HR Utility App
@@ -123,7 +123,7 @@ Calcola il **costo annuo di un dipendente** per l'azienda a partire dagli elemen
 
 ## Scarica e installa
 
-1. Apri la pagina **[Releases](https://github.com/GITHUB_UTENTE/HRUtilityApp/releases/latest)**.
+1. Apri la pagina **[Releases](https://github.com/rmorra-dev/HRUtilityApp/releases/latest)**.
 2. Scarica **`HRUtility_Setup_<versione>.exe`** (installer) oppure lo **zip portatile**.
 3. Avvia l'installer: non servono diritti di amministratore. Troverai HR Utility nel menu Start.
 4. Dalla stessa pagina scarica anche i **4 file `.hrmod`** (le utility vere e proprie) e installali nel portale: vedi [Installa le utility (moduli)](#installa-le-utility-moduli) qui sotto.
@@ -138,7 +138,7 @@ Al primo avvio il portale è **vuoto**: le 4 utility non fanno parte del program
 
 <p align="center"><img src="images/portale.png" alt="Portale vuoto, da installare i moduli" width="85%"></p>
 
-1. Nella stessa pagina **[Releases](https://github.com/GITHUB_UTENTE/HRUtilityApp/releases/latest)** dell'eseguibile trovi anche **4 file `.hrmod`** (uno per utility: IRPEF, Detrazioni, Split CSV, Costo del lavoro). Scaricali: sono piccoli file, pochi KB ciascuno.
+1. Nella stessa pagina **[Releases](https://github.com/rmorra-dev/HRUtilityApp/releases/latest)** dell'eseguibile trovi anche **4 file `.hrmod`** (uno per utility: IRPEF, Detrazioni, Split CSV, Costo del lavoro). Scaricali: sono piccoli file, pochi KB ciascuno.
 2. Nel portale clicca **«Installa modulo...»** (in alto a destra) e seleziona il primo file `.hrmod` scaricato: la utility compare subito come card, senza riavviare il programma.
 3. Ripeti per gli altri file: alla fine avrai tutte e 4 le card.
 4. Per **aggiornare** una utility quando esce una versione nuova del suo modulo: scarica il nuovo file `.hrmod` e installalo di nuovo allo stesso modo, sovrascrive quello vecchio.
@@ -224,10 +224,10 @@ HR Utility App ha **quattro utility oggi, ma l'obiettivo è averne molte di più
 
 | Cosa | Come |
 |---|---|
-| 💡 **Proporre una nuova utility** | [Apri una proposta](https://github.com/GITHUB_UTENTE/HRUtilityApp/issues/new?template=proposta-utility.yml): descrivi il problema, i dati che hai in mano e il risultato che vorresti |
-| 🛠️ **Migliorare una utility esistente** | [Suggerisci un miglioramento](https://github.com/GITHUB_UTENTE/HRUtilityApp/issues/new?template=miglioramento.yml) |
-| 🐞 **Segnalare un errore o un risultato diverso dal tuo software paghe** | [Segnala un errore](https://github.com/GITHUB_UTENTE/HRUtilityApp/issues/new?template=segnalazione-errore.yml), con fonte normativa se possibile |
-| 💬 **Discutere, votare le idee, condividere un caso d'uso** | [Discussioni](https://github.com/GITHUB_UTENTE/HRUtilityApp/discussions) |
+| 💡 **Proporre una nuova utility** | [Apri una proposta](https://github.com/rmorra-dev/HRUtilityApp/issues/new?template=proposta-utility.yml): descrivi il problema, i dati che hai in mano e il risultato che vorresti |
+| 🛠️ **Migliorare una utility esistente** | [Suggerisci un miglioramento](https://github.com/rmorra-dev/HRUtilityApp/issues/new?template=miglioramento.yml) |
+| 🐞 **Segnalare un errore o un risultato diverso dal tuo software paghe** | [Segnala un errore](https://github.com/rmorra-dev/HRUtilityApp/issues/new?template=segnalazione-errore.yml), con fonte normativa se possibile |
+| 💬 **Discutere, votare le idee, condividere un caso d'uso** | [Discussioni](https://github.com/rmorra-dev/HRUtilityApp/discussions) |
 | ⭐ **Far conoscere il progetto** | Lascia una stella al repository e passalo a colleghi e studi |
 
 ### Una buona proposta contiene
@@ -257,7 +257,7 @@ Le proposte più richieste e meglio descritte passano in testa alla lista. Maggi
 
 ## Domande frequenti
 
-**Il portale si apre vuoto, dove sono le utility?** Vanno installate una volta: scarica i 4 file `.hrmod` dalla pagina [Releases](https://github.com/GITHUB_UTENTE/HRUtilityApp/releases/latest) e installali da *«Installa modulo...»* nel portale. Vedi [Installa le utility (moduli)](#installa-le-utility-moduli).
+**Il portale si apre vuoto, dove sono le utility?** Vanno installate una volta: scarica i 4 file `.hrmod` dalla pagina [Releases](https://github.com/rmorra-dev/HRUtilityApp/releases/latest) e installali da *«Installa modulo...»* nel portale. Vedi [Installa le utility (moduli)](#installa-le-utility-moduli).
 
 **Funziona senza Internet?** Sì, anche l'attivazione della licenza e l'installazione di un modulo già scaricato. Internet serve solo per scaricare i file da GitHub e per il controllo facoltativo delle nuove versioni.
 
@@ -267,13 +267,13 @@ Le proposte più richieste e meglio descritte passano in testa alla lista. Maggi
 
 **I miei dati vengono inviati da qualche parte?** No. Tutto resta sul tuo computer (vedi [I tuoi dati restano tuoi](#i-tuoi-dati-restano-tuoi)).
 
-**Il risultato differisce di pochi centesimi dal mio software paghe. Perché?** Spesso dipende dal modo di arrotondare i rapporti nelle formule di detrazione. La guida spiega i passaggi, così puoi confrontarli. Se pensi sia un errore, [segnalalo](https://github.com/GITHUB_UTENTE/HRUtilityApp/issues/new?template=segnalazione-errore.yml).
+**Il risultato differisce di pochi centesimi dal mio software paghe. Perché?** Spesso dipende dal modo di arrotondare i rapporti nelle formule di detrazione. La guida spiega i passaggi, così puoi confrontarli. Se pensi sia un errore, [segnalalo](https://github.com/rmorra-dev/HRUtilityApp/issues/new?template=segnalazione-errore.yml).
 
 **Posso usarlo su più PC dello studio?** Sì: ogni PC ha i propri dati. Per portare scaglioni, aliquote e calcoli salvati su un altro PC copia la cartella descritta sopra.
 
 **Esiste per Mac o Linux?** Al momento solo Windows 10/11.
 
-**Quando esce l'aggiornamento con le nuove regole fiscali?** Gli scaglioni IRPEF e le aliquote del costo del lavoro li aggiorni da solo nel programma; le regole delle detrazioni arrivano con le nuove versioni, annunciate in [Releases](https://github.com/GITHUB_UTENTE/HRUtilityApp/releases).
+**Quando esce l'aggiornamento con le nuove regole fiscali?** Gli scaglioni IRPEF e le aliquote del costo del lavoro li aggiorni da solo nel programma; le regole delle detrazioni arrivano con le nuove versioni, annunciate in [Releases](https://github.com/rmorra-dev/HRUtilityApp/releases).
 
 ---
 
@@ -288,6 +288,6 @@ Le proposte più richieste e meglio descritte passano in testa alla lista. Maggi
 ## Autore e contatti
 
 Un progetto di **[focus-lavoro.it](https://focus-lavoro.it)**, piattaforma per HR manager e consulenti del lavoro.
-Per idee, segnalazioni e domande usa le [Issues](https://github.com/GITHUB_UTENTE/HRUtilityApp/issues) e le [Discussioni](https://github.com/GITHUB_UTENTE/HRUtilityApp/discussions) di questo repository.
+Per idee, segnalazioni e domande usa le [Issues](https://github.com/rmorra-dev/HRUtilityApp/issues) e le [Discussioni](https://github.com/rmorra-dev/HRUtilityApp/discussions) di questo repository.
 
 <sub>HR Utility App è uno strumento indipendente e non è affiliato ad alcun produttore di software paghe. Tutti i marchi citati appartengono ai rispettivi proprietari.</sub>
