@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Domande e discussioni
+    url: https://github.com/GITHUB_UTENTE/HRUtilityApp/discussions
+    about: Per domande, confronto sulle idee e condivisione di casi d'uso.
+  - name: focus-lavoro.it
+    url: https://focus-lavoro.it
+    about: Il sito di riferimento per HR manager e consulenti del lavoro.
