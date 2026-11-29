@@ -26,6 +26,7 @@ Nasce dall'esperienza sul campo e cresce con le idee di chi la usa: **se ti manc
 - [Le utility](#le-utility)
 - [Come si presenta](#come-si-presenta)
 - [Scarica e installa](#scarica-e-installa)
+- [Installa le utility (moduli)](#installa-le-utility-moduli)
 - [Licenza](#licenza)
 - [Aggiornamenti](#aggiornamenti)
 - [I tuoi dati restano tuoi](#i-tuoi-dati-restano-tuoi)
@@ -125,16 +126,41 @@ Calcola il **costo annuo di un dipendente** per l'azienda a partire dagli elemen
 1. Apri la pagina **[Releases](https://github.com/GITHUB_UTENTE/HRUtilityApp/releases/latest)**.
 2. Scarica **`HRUtility_Setup_<versione>.exe`** (installer) oppure lo **zip portatile**.
 3. Avvia l'installer: non servono diritti di amministratore. Troverai HR Utility nel menu Start.
+4. Dalla stessa pagina scarica anche i **4 file `.hrmod`** (le utility vere e proprie) e installali nel portale: vedi [Installa le utility (moduli)](#installa-le-utility-moduli) qui sotto.
 
 **Requisiti:** Windows 10 o 11 a 64 bit.
 
 > 🛡️ Se Windows mostra *«Windows ha protetto il PC»*: clic su **Ulteriori informazioni → Esegui comunque**. Succede con le applicazioni non ancora riconosciute da Microsoft. Scarica il programma solo da questa pagina.
+
+## Installa le utility (moduli)
+
+Al primo avvio il portale è **vuoto**: le 4 utility non fanno parte del programma principale, sono **moduli** a parte da installare una volta, così in futuro aggiornarne una sola non richiede di riscaricare tutto il programma.
+
+<p align="center"><img src="images/portale.png" alt="Portale vuoto, da installare i moduli" width="85%"></p>
+
+1. Nella stessa pagina **[Releases](https://github.com/GITHUB_UTENTE/HRUtilityApp/releases/latest)** dell'eseguibile trovi anche **4 file `.hrmod`** (uno per utility: IRPEF, Detrazioni, Split CSV, Costo del lavoro). Scaricali: sono piccoli file, pochi KB ciascuno.
+2. Nel portale clicca **«Installa modulo...»** (in alto a destra) e seleziona il primo file `.hrmod` scaricato: la utility compare subito come card, senza riavviare il programma.
+3. Ripeti per gli altri file: alla fine avrai tutte e 4 le card.
+4. Per **aggiornare** una utility quando esce una versione nuova del suo modulo: scarica il nuovo file `.hrmod` e installalo di nuovo allo stesso modo, sovrascrive quello vecchio.
+5. Per **rimuoverne una**: tasto destro sulla sua card → «Rimuovi modulo...».
+
+> 💡 Puoi installare solo le utility che ti servono, e aggiungerne altre in qualsiasi momento, anche quelle che usciranno in futuro.
 
 ## Licenza
 
 L'uso di HR Utility è regolato da una **licenza con scadenza e per moduli**: ogni utility ha un codice di 3 caratteri e la licenza abilita i moduli scelti fino alla data di scadenza.
 
 <p align="center"><img src="images/licenza.png" alt="Finestra Licenza" width="55%"></p>
+
+### Prova subito con la licenza demo
+
+Per provare tutte e 4 le utility senza attendere, usa la **licenza demo** valida fino al **23/02/2027**: scarica [`demo.lic`](demo.lic) e caricalo da *Licenza…* nel portale (oppure incolla il testo qui sotto).
+
+```
+HRU1.PMRHMIR2-GEWCEYZC-HIREIZLN-N4QHA5LC-MJWGSY3B-EIWCE2JC-HIRDEMBS-GYWTCMJN-GI2SELBC-MURDUIRS-GAZDOLJQ-GIWTEMZC-FQRG2IR2-LMRCUIS5-PUWGDUDE-SC5NN5NO-JONZM242-ULKRHN3P-JSCWHDZN-XHIRH6TM-Z6A2FU3J-3UEPWG4U-URZVJRXB-CF7UE2DZ-XCMQGYHD-IUN57OFQ-EUMJQFQH
+```
+
+Alla scadenza il programma smette di sbloccare i moduli, ma **i tuoi dati restano intatti**: basta attivare una licenza nuova (demo rinnovata o reale) per riprendere da dove avevi lasciato.
 
 - **Attivazione semplice**: pulsante *Licenza…* in basso nel portale, incolla il testo ricevuto (o carica il file `.lic`) e premi *Attiva licenza*. Funziona **senza Internet**.
 - **Moduli**: quelli non inclusi sono segnalati sulla card come *«Non incluso nella licenza»*; ampliare la licenza è sufficiente per abilitarli.
@@ -231,7 +257,9 @@ Le proposte più richieste e meglio descritte passano in testa alla lista. Maggi
 
 ## Domande frequenti
 
-**Funziona senza Internet?** Sì, anche l'attivazione della licenza. Internet serve solo per il controllo facoltativo delle nuove versioni.
+**Il portale si apre vuoto, dove sono le utility?** Vanno installate una volta: scarica i 4 file `.hrmod` dalla pagina [Releases](https://github.com/GITHUB_UTENTE/HRUtilityApp/releases/latest) e installali da *«Installa modulo...»* nel portale. Vedi [Installa le utility (moduli)](#installa-le-utility-moduli).
+
+**Funziona senza Internet?** Sì, anche l'attivazione della licenza e l'installazione di un modulo già scaricato. Internet serve solo per scaricare i file da GitHub e per il controllo facoltativo delle nuove versioni.
 
 **Cosa succede quando la licenza scade?** I moduli si bloccano, i dati restano sul tuo computer e tornano utilizzabili appena attivi una licenza rinnovata.
 
