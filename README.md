@@ -154,10 +154,10 @@ L'uso di HR Utility è regolato da una **licenza con scadenza e per moduli**: og
 
 ### Prova subito con la licenza demo
 
-Per provare tutte e 4 le utility senza attendere, usa la **licenza demo** valida fino al **23/02/2027**: scarica [`demo.lic`](demo.lic) e caricalo da *Licenza…* nel portale (oppure incolla il testo qui sotto).
+Per provare tutte e 4 le utility senza attendere, usa la **licenza demo** valida fino al **31/12/2999**: scarica [`demo.lic`](demo.lic) e caricalo da *Licenza…* nel portale (oppure incolla il testo qui sotto).
 
 ```
-HRU1.PMRHMIR2-GEWCEYZC-HIREIZLN-N4QHA5LC-MJWGSY3B-EIWCE2JC-HIRDEMBS-GYWTCMJN-GI2SELBC-MURDUIRS-GAZDOLJQ-GIWTEMZC-FQRG2IR2-LMRCUIS5-PUWGDUDE-SC5NN5NO-JONZM242-ULKRHN3P-JSCWHDZN-XHIRH6TM-Z6A2FU3J-3UEPWG4U-URZVJRXB-CF7UE2DZ-XCMQGYHD-IUN57OFQ-EUMJQFQH
+HRU1.PMRHMIR2-GEWCEYZC-HIREIRKN-J4QFG4TM-EIWCE2JC-HIRDEMBS-GYWTCMJN-GI4SELBC-MURDUIRS-HE4TSLJR-GIWTGMJC-FQRG2IR2-LMREGRCM-EIWCEQ2T-KYRCYISE-IVKCELBC-JFJFAIS5-PX3NH6HR-MUR7C4BY-HFEUX2R7-GSMAUFR7-WQW4MKEU-FEBMKTGG-S7WTCHO4-T4MZEEZZ-KGBYZ33G-KQYQRUZ2-GQSQUVUW-ZWEQ3FC4-EHQAZZIF
 ```
 
 Alla scadenza il programma smette di sbloccare i moduli, ma **i tuoi dati restano intatti**: basta attivare una licenza nuova (demo rinnovata o reale) per riprendere da dove avevi lasciato.
